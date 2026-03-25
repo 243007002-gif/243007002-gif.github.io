@@ -367,7 +367,6 @@ button { cursor: pointer; font-family: inherit; border: none; background: none; 
   z-index: 2;
   max-width: 700px;
   padding: 0 24px;
-  margin-left: calc((100vw - 1200px) / 2);
   margin-left: max(24px, calc((100vw - 1200px) / 2));
 }
 
